@@ -1,0 +1,30 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Rally Cross",
+  "system": "PS1",
+  "type": "recomp",
+  "project": "Rally Cross for ROG Ally",
+  "status": "in-progress",
+  "targets": [
+    "Linux"
+  ],
+  "original": {
+    "region": "USA",
+    "serial": "SCUS-94308"
+  },
+  "toolchain": "Deadstation",
+  "approach": "Linux x86-64 adaptation of the statically recompiled Rally Cross module with an SDL display and Vulkan rendering.",
+  "maintainers": [
+    {
+      "name": "Cyberbonzo",
+      "link": "https://github.com/Cyberbonzo"
+    }
+  ],
+  "links": [
+    {
+      "label": "emulator-deadstation-1-recomp-rally-cross",
+      "url": "https://github.com/tyrannotorus/emulator-deadstation-1-recomp-rally-cross"
+    }
+  ],
+  "notes": "The build checks the CHD header SHA-1 62c54f5e1f989126a1f034c39646a0336c6c8321. The 1024 × 768 image keeps its 4:3 aspect ratio on a 1080p display."
+}
